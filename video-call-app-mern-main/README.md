@@ -29,5 +29,5 @@ It was developed as part of a company-assigned task to demonstrate **Zoom API in
 - Add user authentication & role-based access.
 - Ability to edit or delete meetings.
 - Improved UI/UX and responsive design.
-- Notifications and reminders for upcoming meetings.
+
 
